@@ -1,0 +1,76 @@
+*{ 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sa;
+
+}
+body{
+    background-color: #faf6fa;
+    padding: 30px 0;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.task-title{
+    color: #d97724;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+.box{
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #efe6dd;
+}
+.task1{
+    text-align: center;
+}
+.task1 h2{
+    color:#e67e22;
+    font-size: 32px;
+    margin-bottom: 15px ;
+}
+.task1 p{
+    color: #7f8c8d;
+    font-size: 16px;
+}
+.book-card{
+    background-color: #efe6dd;
+    padding: 3px;
+    width: 90%;
+    margin:2% auto
+}
+.book-card{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    color:#222;
+    margin-bottom: 1px;
+}
+.book-card .author{
+    font-style: italic;
+    color:gray
+    font-size: 14px;
+    margin-bottom: 2%
+}
+.book-card .price{
+    margin-bottom: 2%;
+}
+.book-card .old-price{
+    text-decoration: line-through;
+    color: gray;
+    font-size: 14px;
+}
+.book-card .new-price{
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 18px;
+}
+.book-card{
+    color: #d96b27;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
