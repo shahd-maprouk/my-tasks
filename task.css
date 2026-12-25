@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.d-inline-block{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.text-aline{
+    text-align: center;
+}
+.w20{
+    width: 20%;
+}
+.w50{
+    width: 50%;
+}
+#navbar ul{
+    text-align: center;
+}
+
+#navbar ul .d-inline-block{
+
+    text-decoration: none;
+    color: black;
+
+} 
+#navbar ul .d-inline-block{
+     margin: 0 15px;
+}
+#booking-form{
+    background-color: rgb(137, 79, 181);
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+}
+#booking-form h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#booking-form input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(201, 198, 198);
+    color: white;
+}
+#booking-form input::placeholder{
+    color: white;
+}
+#btn-book{
+    width: 100%;
+    padding: 12px;
+    background-color: #ff9E0C;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.w35{
+    width: 25%;
+}
+img{
+    border-radius: 20px;
+    display: inline-block;
+    vertical-align: top;
+    align-items: stretch;
+    height: 430px; 
+    width: 65%
+    
+}
